@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="P01 - OddLines/P01 - OddLines.csproj" />
+  <Project Path="P02 - LineNumbers/P02 - LineNumbers.csproj" />
+  <Project Path="P03 - WordCount/P03_WordCount.csproj" />
+  <Project Path="P04 - CopyBinaryFile/P04 - CopyBinaryFile.csproj" Id="4c82bfea-3d92-45f4-9248-a6cfad1957f1" />
+  <Project Path="P05 - SlicingFile/P05_SlicingFile.csproj" />
+</Solution>
